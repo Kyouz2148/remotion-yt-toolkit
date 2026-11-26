@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+out/
+footage-index.json
+YOUTUBE_PACK.md

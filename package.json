@@ -1,0 +1,36 @@
+{
+  "name": "remotion-yt-toolkit",
+  "version": "1.0.0",
+  "description": "Automação para YouTube integrada ao Remotion & Antigravity: gera capítulos, descrição, títulos, variações de YouTubeThumbnail (yt-pack-generator) e indexa vídeos brutos para busca por assunto e inserção direta na TimelineEditor (footage-indexer).",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "remotion-yt-toolkit": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js",
+    "test": "node --test test/*.test.js",
+    "check": "node --check ./bin/cli.js && node --check ./src/index.js && node --check ./src/ytPackGenerator.js && node --check ./src/footageIndexer.js"
+  },
+  "keywords": [
+    "remotion",
+    "youtube",
+    "whisper",
+    "ffmpeg",
+    "video-automation",
+    "mcp",
+    "antigravity"
+  ],
+  "author": "Alan Godois (Kyouz)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kyouz2148/remotion-yt-toolkit.git"
+  }
+}
